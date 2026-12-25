@@ -4688,6 +4688,8 @@ function TSVImportSurvey($sFullFilePath)
         $iNewSID = $surveyinfo['sid'];
     } else {
         $iNewSID = randomChars(6, '123456789');
+        // XMLImportSurvey() expects a survey ID in the survey row
+        $surveyinfo['sid'] = $iNewSID;
     }
 
 
